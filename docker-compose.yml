@@ -140,7 +140,7 @@ services:
   # phpMyAdmin Service (for development only)
   phpmyadmin:
     container_name: phpmyadmin-container
-    image: phpmyadmin/phpmyadmin:latest
+    image: phpmyadmin/phpmyadmin:5.2
     ports:
       - ${PMA_PORT}:80
     environment:

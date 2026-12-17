@@ -1,0 +1,2 @@
+*.sh text eol=lf
+dockerfiles/* text eol=lf

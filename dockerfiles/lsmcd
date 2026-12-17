@@ -1,9 +1,9 @@
 # Image repository: https://hub.docker.com/_/ubuntu/
-ARG LSMCD_UBUNTU_RELEASE="latest"
+ARG LSMCD_UBUNTU_RELEASE="24.04"
 FROM ubuntu:${LSMCD_UBUNTU_RELEASE}
 
 # Set the default shell to bash
-SHELL ["/bin/bash", "-c"]
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Install OS packages and dependencies
 RUN apt-get update -y && \

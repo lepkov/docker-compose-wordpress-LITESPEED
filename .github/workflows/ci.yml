@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: ShellCheck scripts
+        run: shellcheck -S warning backup_db.sh backup_files.sh clean.sh start.sh
+
+      - name: Validate Docker Compose config
+        run: |
+          cp .env.example .env
+          docker compose config -q

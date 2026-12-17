@@ -10,7 +10,7 @@ This project sets up a WordPress environment using Docker Compose with LiteSpeed
 
 - **LiteSpeed Webserver + LiteSpeed PHP (LSPHP) 7.4/8.1/8.2/8.3 Container**
 - **LiteSpeed Memcached Container**
-- **MariaDB 10.6 Container**
+- **MariaDB 11.4 Container**
 - **phpMyAdmin Container**
 
 ![image](https://github.com/lepkov/docker-compose-wordpress-LITESPEED/assets/23506790/d3f0aa87-6e1d-4e13-9a70-4e4a73ec0581)

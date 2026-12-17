@@ -1,6 +1,6 @@
 # Image repository: https://hub.docker.com/_/mariadb
 # Default value, gets rewritten from the docker-compose.yml
-ARG DB_VERSION="10.6"
+ARG DB_VERSION="11.4"
 FROM mariadb:${DB_VERSION}
 
 # Install OS packages and dependencies
